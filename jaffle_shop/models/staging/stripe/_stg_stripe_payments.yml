@@ -1,0 +1,6 @@
+models:
+  - name: stg_stripe_payments
+    tests:
+    - dbt_utils.expression_is_true:
+        arguments:
+            expression: "payment_amount < 5000 AND payment_amount >= 0"
